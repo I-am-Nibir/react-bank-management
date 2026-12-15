@@ -1,0 +1,1 @@
+export default function DashboardCard({label,value,sub,accent}){return(<section className={`card stat ${accent||''}`}><span>{label}</span><strong>{value}</strong>{sub&&<small>{sub}</small>}</section>);}
